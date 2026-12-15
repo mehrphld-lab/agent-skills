@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "chunk_id": "05",
+  "coverage": {
+    "total_files_listed": 22,
+    "files_read": 15,
+    "files_not_found": 7,
+    "not_found_paths": [
+      "docx/references/ooxml/schemas/ISO-IEC29500-4_2016/sml.md",
+      "docx/references/ooxml/schemas/ecma-376/README.md",
+      "docx/references/ooxml/schemas/mce/mc.md",
+      "docx/references/ooxml/scripts/validation/quick-validation-checks.md",
+      "docx/references/ooxml/scripts/zip-docx.md",
+      "docx/templates/complex-form-letter.md"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "defi-amm-security_DeFi_AMM_Security",
+      "label": "DeFi AMM Security Skill",
+      "entity_type": "skill",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "skill",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metadata": { "skill_name": "defi-amm-security", "version": "1.0.0" }
+    },
+    {
+      "id": "defi-amm-security_reentrancy",
+      "label": "Reentrancy Attack Vulnerability",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_CEI_ordering",
+      "label": "Checks-Effects-Interactions Ordering Pattern",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_donation_attack",
+      "label": "Donation/Inflation Attack on Share Math",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_oracle_manipulation",
+      "label": "Oracle Manipulation via Spot Price",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_TWAP",
+      "label": "Time-Weighted Average Price (TWAP)",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_slippage_protection",
+      "label": "Slippage Protection with amountOutMin and deadline",
+      "entity_type": "concept",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_ReentrancyGuard",
+      "label": "OpenZeppelin ReentrancyGuard",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_SafeERC20",
+      "label": "OpenZeppelin SafeERC20 Library",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_FullMath",
+      "label": "Uniswap FullMath Library (mulDiv)",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_Ownable2Step",
+      "label": "OpenZeppelin Ownable2Step Access Control",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_Slither",
+      "label": "Slither Static Analysis Tool",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_Echidna",
+      "label": "Echidna Smart Contract Fuzzer",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_foundry_forge_fuzz",
+      "label": "Foundry Forge Fuzz Testing",
+      "entity_type": "named_entity",
+      "source_file": "defi-amm-security/SKILL.md",
+      "file_type": "concept",
+      "extraction_method": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-security_Solidity",
+      "label": "Solidity Programming Language",
+      "entity_type": "concept",
+      "source_file": "defi-mmm-security/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "defi-amm-seurity_AMM_contract",
+      "lbel": "Automated Market Maker Contract",
+      "entity_type": "concept",
+      "source_file": "defi-amm-seurity/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_Delivery_Gate",
+      "lbel": "Delivary Gate Stop Hook",
+      "entity_type": "skil",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "skil",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metdata": { "skil_name": "delivery-gate", "version": "1.1.1" }
+    },
+    {
+      "id": "delivery-gate_stop_hook",
+      "lbel": "Claude Code Stop Hook",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_ratinalization_ptterns",
+      "lbel": "Rationalization Detection Regex Patterns",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_larning_ibraies",
+      "lbel": "Larning Library File Check",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_rowth_log",
+      "lbel": "Growth Log (learning capture)",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_quality_gate_py",
+      "lbel": "quality-gate.py Script",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_disk_spce_heck",
+      "lbel": "Disk Space Check (Warn <50GB Block <15GB)",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_defense_in_epth",
+      "lbel": "Defense in Depth (delivery-gate + self-audit)",
+      "entity_type": "concept",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_self_audit",
+      "lbel": "Self-Audit Skill Reference",
+      "entity_type": "reference",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_gateguard",
+      "lbel": "Gateguard Skill Reference",
+      "entity_type": "reference",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "delivery-gate_verification_loop",
+      "lbel": "Verification Loop Skill Reference",
+      "entity_type": "reference",
+      "source_file": "delivery-gate/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "deployment-ptterns_Deployment_Ptterns",
+      "lbel": "Deployment Patterns Skill",
+      "entity_type": "skil",
+      "source_file": "deployment-ptterns/SKILL.md",
+      "file_tye": "skil",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0,
+      "metdata": { "skil_name": "deployment-ptterns" }
+    },
+    {
+      "id": "deployment-ptterns_rolling_deployment",
+      "lbel": "Rolling Deployment Strategy",
+      "entity_type": "concept",
+      "source_file": "deployment-ptterns/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "deployment-ptterns_blue_green_deployment",
+      "lbel": "Blue-Green Deployment Strategy",
+      "entity_type": "concept",
+      "source_file": "deployment-ptterns/SKILL.md",
+      "file_tye": "concept",
+      "extrction_ethod": "EXTRACTED",
+      "confidence_score": 1.0
+    }
+  ]
+}

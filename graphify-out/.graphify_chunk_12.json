@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "jpa-patterns_MarketEntity",
+      "label": "MarketEntity",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_PositionEntity",
+      "label": "PositionEntity",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_MarketStatus",
+      "label": "MarketStatus",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_EntityListeners",
+      "label": "@EntityListeners(AuditingEntityListener.class)",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_EnableJpaAuditing",
+      "label": "@EnableJpaAuditing",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_OneToMany",
+      "label": "@OneToMany(mappedBy = \"market\", cascade = CascadeType.ALL, orphanRemoval = true)",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_LazyLoading",
+      "label": "Default to lazy loading; use JOIN FETCH in queries when needed",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_EAGER",
+      "label": "Avoid EAGER on collections; use DTO projections for read paths",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_FetchStrategies",
+      "label": "JOIN FETCH strategies for N+1 prevention",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_Projections",
+      "label": "DTO projections for read paths",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_Transactions",
+      "label": "@Transactional and @Transactional(readOnly = true)",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_Pagination",
+      "label": "PageRequest and cursor-like pagination with id > :lastId",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_Indexing",
+      "label": "Add indexes for common filters (status, slug, foreign keys); composite indexes matching query patterns",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_HikariCP",
+      "label": "HikariCP connection pooling properties (maximum-pool-size, minimum-idle, connection-timeout, validation-timeout)",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_LOBHandling",
+      "label": "spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true for PostgreSQL LOB handling",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "jpa-patterns_Caching",
+      "label": "1st-level cache is per EntityManager; for read-heavy entities, consider second-level cache cautiously with eviction strategy",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "jpa-patterns_Migrations",
+      "label": "Use Flyway or Liquibase; never rely on Hibernate auto DDL in production; keep migrations idempotent and additive",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "jpa-patterns_Testing",
+      "label": "@DataJpaTest with Testcontainers; assert SQL efficiency using logs with DEBUG/TRACE levels",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/jpa-patterns/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "knowledge-ops_KnowledgeArchitecture",
+      "label": "Knowledge Architecture: Layer 1 (Active execution truth) through Layer 6 (Local context/archive folder)",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/knowledge-ops/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "knowledge-ops_IngestionWorkflow",
+      "label": "Ingestion Workflow: Classify → Deduplicate → Store → Index",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/knowledge-ops/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "knowledge-ops_MemoryPatterns",
+      "label": "Memory Patterns: Short-term (TodoWrite), Medium-term (project memory files), Long-term (GitHub/Linear/KB), Semantic layer (MCP knowledge graph)",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/knowledge-ops/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "knowledge-ops_BestPractices",
+      "label": "Best Practices: Concise memory files, YAML frontmatter, deduplicate before storing, one canonical home per fact, consistent naming (lowercase-kebab-case), tag entries with topics/categories",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/knowledge-ops/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "knowledge-ops_QualityGate",
+      "label": "Quality Gate: No duplicate entries, sensitive data redacted from Git-tracked files, indexes and summaries updated, appropriate storage layer chosen, cross-references added where relevant",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/knowledge-ops/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_StructuredConcurrency",
+      "label": "Structured Concurrency: Scope hierarchy (Application → viewModelScope → coroutineScope), never use GlobalScope",
+      "file_type": "document",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 1.0
+    },
+    {
+      "id": "kotlin-coroutines-flows_ParallelDecomposition",
+      "label": "Parallel Decomposition: Use coroutineScope + async for parallel work; supervisorScope when child failures should not cancel siblings",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_ColdFlow",
+      "label": "Cold Flow — One-Shot to Stream Conversion: flow { re-emits whenever database changes }",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_StateFlow",
+      "label": "StateFlow for UI State: StateFlow with stateIn(scope = viewModelScope, started = SharingStarted.WhileSubscribed(5_000))",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_CombineMultipleFlows",
+      "label": "Combining Multiple Flows: combine() with stateIn() for uiState",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_FlowOperators",
+      "label": "Flow Operators: debounce(300), distinctUntilChanged(), flatMapLatest(), retryWhen with exponential backoff",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_SharedFlow",
+      "label": "SharedFlow for One-Time Events: _effects = MutableSharedFlow<Effect>() with effects: SharedFlow<Effect>",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_Dispatchers",
+      "label": "Dispatchers: Default (CPU-intensive), IO (I/O-bound), Main (UI, default in viewModelScope)",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_Cancellation",
+      "label": "Cancellation: Cooperative cancellation with ensureActive(); cleanup with try/finally; Cleanup always runs even on cancellation",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "kotlin-coroutines-flows_TestingStateFlow",
+      "label": "Testing StateFlow with Turbine: runTest { viewModel.state.test { assertEquals(...) } }",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_TestingFlows",
+      "label": "Testing Flows with advanceTimeBy and advanceUntilIdle",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_TestingTestDispatcher",
+      "label": "Testing with TestDispatcher: StandardTestDispatcher and advanceTimeBy/advanceUntilIdle",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_PropertyBasedTesting",
+      "label": "Property-Based Testing: forAll<String> { s -> s.reversed().reversed() == s }; custom generators with Arb.bind",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "kotlin-coroutines-flows_AntiPatterns",
+      "label": "Anti-Patterns to Avoid: GlobalScope, collecting in init {}, MutableStateFlow with mutable collections, catching CancellationException, flowOn(Dispatchers.Main), Flow in @Composable without remember",
+      "file_type": "concept",
+      "source_file": "/Users/mac/.config/opencode/skills/kotlin-coroutines-flows/SKILL.md",
+      "confidence_score": 0.95
+    }
+  ],
+  "edges": [
+    {
+      "source": "jpa-patterns_MarketEntity",
+      "target": "jpa-patterns_PositionEntity",
+      "relationship": "one-to-many",
+      "confidence_score": 0.98
+    },
+    {
+      "source": "jpa-patterns_MarketEntity",
+      "target": "jpa-patterns_MarketStatus",
+      "relationship": "has-status",
+      "confidence_score": 0.95
+    },
+    {
+      "source": "jpa-patterns_EntityListeners",
+      "target": "jpa-patterns_EnableJpaAuditing",
+      "relationship": "enables-auditing",
+      "confidence_score": 0.97
+    },
+    {
+      "source": "jpa-patterns_OneToMany",
+      "target": "jpa-patterns_LazyLoading",
+      "relationship": "defaults-to",
+      "confidence_score": 0.92
+    },
+    {
+      "source": "jpa-patterns_OneToMany",
+      "target": "jpa-patterns_EAGER",
+      "relationship": "avoid-in-collections",
+      "confidence_score": 0.92
+    },
+    {
+      "source": "jpa-patterns_FetchStrategies",
+      "target": "jpa-patterns_Projections",
+      "relationship": "used-with",
+      "confidence_score": 0.9
+    },
+    {
+      "source": "jpa-patterns_Transactions",
+      "target": "jpa-patterns_Pagination",
+      "relationship": "optimize-with",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "jpa-patterns_Indexing",
+      "target": "jpa-patterns_Caching",
+      "relationship": "complements",
+      "confidence_score": 0.88
+    },
+    {
+      "source": "knowledge-ops_KnowledgeArchitecture",
+      "target": "knowledge-ops_IngestionWorkflow",
+      "relationship": "defines",
+      "confidence_score": 1.0
+    },
+    {
+      "source": "knowledge-ops_KnowledgeArchitecture",
+      "target": "knowledge-ops_MemoryPatterns",
+      "relationship": "describes",
+      "confidence_score": 0.95
+    },
+    {
+      "source": "knowledge-ops_IngestionWorkflow",
+      "target": "knowledge-ops_BestPractices",
+      "relationship": "guides",
+      "confidence_score": 0.95
+    },
+    {
+      "source": "knowledge-ops_MemoryPatterns",
+      "target": "knowledge-ops_QualityGate",
+      "relationship": "satisfies",
+      "confidence_score": 0.95
+    },
+    {
+      "source": "kotlin-coroutines-flows_StructuredConcurrency",
+      "target": "kotlin-coroutines-flows_ParallelDecomposition",
+      "relationship": "part-of",
+      "confidence_score": 0.97
+    },
+    {
+      "source": "kotlin-coroutines-flows_ColdFlow",
+      "target": "kotlin-coroutines-flows_StateFlow",
+      "relationship": "converts-to",
+      "confidence_score": 0.9
+    },
+    {
+      "source": "kotlin-coroutines-flows_StateFlow",
+      "target": "kotlin-coroutines-flows_CombineMultipleFlows",
+      "relationship": "used-with",
+      "confidence_score": 0.92
+    },
+    {
+      "source": "kotlin-coroutines-flows_FlowOperators",
+      "target": "kotlin-coroutines-flows_SharedFlow",
+      "relationship": "includes",
+      "confidence_score": 0.88
+    },
+    {
+      "source": "kotlin-coroutines-flows_Dispatchers",
+      "target": "kotlin-coroutines-flows_Cancellation",
+      "relationship": "context-for",
+      "confidence_score": 0.95
+    },
+    {
+      "source": "kotlin-coroutines-flows_TestingStateFlow",
+      "target": "kotlin-coroutines-flows_TestingFlows",
+      "relationship": "related-to",
+      "confidence_score": 0.9
+    },
+    {
+      "source": "kotlin-coroutines-flows_TestingTestDispatcher",
+      "target": "kotlin-coroutines-flows_PropertyBasedTesting",
+      "relationship": "complements",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "kotlin-coroutines-flows_AntiPatterns",
+      "target": "kotlin-coroutines-flows_StructuredConcurrency",
+      "relationship": "avoids",
+      "confidence_score": 0.95
+    }
+  ]
+}

@@ -1,0 +1,2917 @@
+{
+  "taste-application/scripts/pipeline.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/init.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/package_skill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_pack.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "router/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "council-multi-model/scripts/review-with-codex.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-missing-note-builder/scripts/link_audit.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/security-revew/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "swiftui-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "general-syntax/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "brand-voice/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "angular-developer/references/angular-aria.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "plan-canvas/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/page-blueprints.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "foundation-models-on-device/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/rtstream-reference.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "django-celery/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "make-interfaces-feel-better/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "supermind/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/eval-viewer/generate_review.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gan-style-harness/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "evm-token-decimals/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "s3-sticky-pinned.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "deep-research/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "visa-doc-translate/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "santa-method/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "messages-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/grade.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f4-step-sequence.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/typography-system.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "social-publisher/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/plates.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "benchmark-methodology/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/security-bounty-hunter/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/verify.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dev-team/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "mysql-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-slides/scripts/extract-pptx.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "angular-developer/references/angular-animations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "council/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "database-migrations/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "project-flow-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-training/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "nuxt4-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "benchmark-optimization-loop/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/generate.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/product-ui-principles.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "google-workspace-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/assemble.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "fact-and-claim-auditor/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "general-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "data-throughput-accelerator/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h7-demo-video-clipped-by-viewport-edge.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/modern-screenshot.umd.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-baskets/scripts/ito-baskets.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rules-distill/scripts/scan-rules.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/scripts/runner.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "personal-context/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f1-bento-grid.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "golang-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "e2e-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/layout.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "growth-log/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/tests/test_parser.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "fsharp-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/quieter.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/improve_description.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/run_eval.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "energy-procurement/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/references/schemas.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/manim_geo.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-design-direction/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "investor-materials/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n11-mega-menu.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/reference.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/workflow_graphs.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "scientific-db-pubmed-database/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/scripts/parser.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/agents/grader.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "quarkus-verification/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/export.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/overdrive.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "api-connector-builder/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rust-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/forge.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "swift-actor-persistence/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "article-writing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/new-work.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/providers.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "react-performance/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/scripts/detect-project.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/assets/text-animations-typewriter.tsx": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "parallel-execution-optimizer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h2-split-diptych.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "tdd-workflow/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/cli.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/hooks/session-start.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "nutrient-document-processing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/agents/session-guardian.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "emilkowalski/README.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "vue-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/compositions.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/tests/test_runner.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/tailwind.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validators/redlining.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/check_bounding_boxes.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/assemble.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/boundary-rules.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "postgres-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/__main__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/android.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n10-floating-on-scroll-morph.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "architecture-decision-records/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "scientific-pkg-gget/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "exa-search/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "strategic-compact/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "mind-map-v2/scripts/mindmap_gen.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "autonomous-loops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "golang-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/transcribe-captions.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n4-hidden-behind-k.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/interview.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/audit.native.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/routing.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ecc-tools-cost-audit/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-stocktake/scripts/quick-diff.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/adapt.native.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_schema.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/forms.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-pipeline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "esign-field-placement/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/helpers/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "motion-foundations/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h1-marquee.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/common.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/timeline.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-inference/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n1b-saas-three-section.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/operate.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-utils/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/cadence.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/parser.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/assets.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/grader.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/mint.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-note-writer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "s5-bottom-anchored.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/mint3d.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_providers.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "agent-self-evaluation/scripts/evaluate.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "react-native-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/render3d.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/skill-scout/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "unified-notifications-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/package_skill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/ios.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/pyproject.toml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n8-terminal-command.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/run_loop.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "s2-hanging.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/generate_report.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "human-writing-editor/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/create_validation_image.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/colorize.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "delivery-gate/hooks/quality-gate.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n5-floating-pill.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/skill-creator/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/pyproject.toml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "springboot-verification/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/migrate.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f5-annotated-screenshot.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "quarkus-tdd/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dox/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_offline_fixture.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "uncloud/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/harden.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "github-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/frames.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ralphinho-rfc-pipeline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "team-builder/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "production-audit/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/output-template.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/frames.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "automation-audit-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "benchmark/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-agent-loop/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_multimodal_contract.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "nasiko-control-plane/agents/openai.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/api-reference.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dart-flutter-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/integration.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/audio.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_timeline_export.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/cadence.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h6-photographic-fold.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/polish.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "perl-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "general-debug/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/document.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/adapt.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "plankton-code-quality/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-compute/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/helpers/pptx_theme.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f3-tabular-spec-sheet.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "master-agreement-generator/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/search.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "windows-desktop-e2e/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "django-verification/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/hooks.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "deployment-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "terminal-opener/agents/openai.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/run.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "mcp-server-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-baskets/agents/openai.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_provenance.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "doc-structure-mindmap/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ecc-guide/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-ui-ux-designer-skill-typography-flex/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/workflow.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "x-api/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "workspace-surface-audit/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "counterparty-channel-discipline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/falapi.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/agents/start-observer.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "documentation-lookup/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "hookify-rules/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "recsys-pipeline-architect/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/shape.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "python-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-frameworks/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/component-review.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/quick_validate.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "image-logo-icons/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/naming-system.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/edit-operations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/onboard.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/apply.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/scripts/scenario_generator.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "product-lens/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/falapi.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "unified-memory/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/info.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/shared.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/capture.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/report.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/skill-optimizer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-core/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/SOURCE.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/layout-flexibility.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "fal-ai-media/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-change-feature/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pest-specialist/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/utils.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/region-map.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/craft-floor.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rust-core/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "terminal-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "market-research/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "counterparty-channel-discipline/references/channel-policy.example.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "design-system/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_apply.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "opensource-pipeline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/pack.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validators/pptx.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "prediction-market-risk-review/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ios-icon-gen/scripts/generate_icons.swift": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/scripts/grader.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ios-icon-gen/scripts/iconify_gen.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/optimize.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "team-agent-orchestration/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "defi-amm-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/clarify.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "persian-docx-standardizer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/import-srt-captions.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "s4-inline-no-break.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/assets/text-animations-word-highlight.tsx": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h8-mockup-split-browser-framed.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "perl-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "research-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/component-spec.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "social-graph-ranker/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "operator-approval-loop/references/approval-ledger.sql": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/skill-comply/pyproject.toml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/extract_form_structure.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-refine-code/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "contract-first/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "video-editing/assets/fusion/ito-production-v1/install_ito_production_v1.lua": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/scientific-thinking-scholar-evaluation/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-stocktake/scripts/save-results.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/streaming.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "customs-trade-compliance/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "blueprint/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "git-workflow/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ui-ux-design-system/reference/ux-principles.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning/evaluate-session.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "video-editing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "homelab-vlan-segmentation/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "cpp-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/hooks/observe.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n13-inline-cmdk-pill.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/index-operations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "python-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "lint-hunter/src/explain_error.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/stills.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_resolve.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "autonomous-agent-harness/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rails-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "safety-guard/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rules-distill/scripts/scan-skills.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/live-browser.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n12-banner-retract.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ron-specialist/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/utils.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "csharp-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "/Users/mac/config/opencode/skills/api-design/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/error-handling.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ecc-recipes/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_media_utilities.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/scripts/ws_listener.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/design-tokens.css": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/craft.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "flox-environments/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-a11y/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/accept_changes.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-compute/agents/openai.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/spec_generator.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "finance-billing-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/seo/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "blender-motion-state-inspection/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/fixtures/tdd_spec.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/pack.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-slides/scripts/export-pdf.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/timeline.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "generating-python-installer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "fastapi-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h9-custom-illustration-centerpiece.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-missing-note-builder/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "nodejs-keccak256/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/extract_form_field_info.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ito-baskets/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_multimodal_workflow.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/mint.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n9-edge-aligned-minimal.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/animate.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validators/docx.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "algorithmic-art/templates/generator_template.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/eval-viewer/generate_review.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/charts.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/identity-tension.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "terminal-opener/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "vite-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "token-budget-advisor/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/gacha.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/render3d.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/list.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/convert_pdf_to_images.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/typeset.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n6-newspaper-masthead.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/live-browser-ignores.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/bolder.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "angular-developer/references/cli.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/3d.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/distill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/scientific-thinking-lterature-review/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "cost-aware-llm-pipeline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/check_fillable_fields.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "verification-loop/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "data-scraper-agent/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/aggregate_benhmark.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "emilkowalski/skills/emil-design-eng/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pytorch-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste/references/genre-taxonomy.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "react-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validators/base.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "angular-developer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-skills/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ui-to-vue/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/capcut.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "django-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dashboard-builder/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "perl-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/critique.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_cli.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/scripts/instinct-cli.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/run_eval.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dmux-workflows/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/stream-operations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/resolve.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-ui-ux-designer-with-flex/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "prediction-market-oracle-research/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h5-letter-hero.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "motion-advanced/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "product-capability/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-missing-note-builder/scripts/check_note_shape.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/live-browser-session.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/provenance.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validators/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/init.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/assets.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/workflows/README.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-slides/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/schema.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/live-browser-dom.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-plugins/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "inventory-demand-planning/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dotnet-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "nextjs-turbopack/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "production-scheduling/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-stocktake/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ui-demo/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "tasteforge-video/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/fixtures/tdd_spec.yaml": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "homelab-wireguard-vpn/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/resume.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "intent-driven-development/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/delight.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/agents/comparator.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rust-core/src/init_project.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "council-multi-model/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "inherit-legacy-style/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "error-handling/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-fix-defect/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f2-sticky-scroll-stack.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "motion-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/generate-operations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/validate.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n7-brutal-slab.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/generative.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-stocktake/scripts/scan.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "brand-discovery/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/security-scan/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/comment.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ios-icon-gen/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "investor-outreach/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/scripts/test_parse_instinct.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "homelab-pihole-dns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/references/avatar-style.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "springboot-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "obsidian-missing-note-builder/scripts/find_duplicates.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/fill_fillable_fields.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "eval-harness/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "cost-tracking/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n3-side-rail.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "springboot-tdd/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/runner.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "frontend-design/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "prisma-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rust-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/falapi.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "/Users/mac/config/opencode/skills/autonomous-loops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "unknown": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "tinystruct-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "s1-left-margin-numbered.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/scripts/migrate-homunculus.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "/Users/mac/.config/opencode/opencode/skills/frontend-design/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-timeline/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/visualize.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/live-setup.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "cpp-coding-standards/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "api-design/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/scripts/classifier.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/extract.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/resolve.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "delivery-gate/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-creator/scripts/aggregate_benchmark.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "hallmark/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/doctor.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/animations.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ui-ux-design-system/references/design-system-skills.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "react-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "redis-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "manim-video/assets/network_graph_scene.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/helpers/pptx_chart.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "swift-concurrency-6-2/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/distill.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n1-wordmark-2-links.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "n2-floating-chip.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_integration.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/tests/test_grader.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "video-editing/assets/fusion/ito-v28/install_ito_v28.lua": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/scenario_generator.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "springboot-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/pack.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/audit.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "operator-approval-loop/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "flutter-dart-code-review/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skill-comply/scripts/classifier.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/grade.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/skill-comply/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/taste/timeline.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_distill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/quick_validate.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "customer-billing-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/merge_runs.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "prompt-optimizer/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "quarkus-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/display-captions.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/blender_prop.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/scripts/lib/homunculus-dir.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "saas-product-ui-system/references/app-surface-patterns.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "enterprise-agent-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-comply/prompts/scenario_generator.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "crosspost/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/soffice.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "continuous-learning-v2/agents/observer-loop.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/agents/analyer.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/reference/live.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/resolve_ingest.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "quality-nonconformance/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/apply.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/distill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/media/glitch.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "swift-protocol-di-testing/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-build-mvp/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "rules-distill/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ui-ux-design-system/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h4-stat-led.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "f6-product-card-grid.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "marketing-campaign/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/distill.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/assets/charts-bar-chart.tsx": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "~/.config/opencode/skills/search-first/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-rect/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docx/scripts/office/helpers/pptx_slide.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "videodb/reference/editor.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/save.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "docker-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/__init__.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-perfrmance/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "orch-add-feature/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "regex-vs-llm-structured-text/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/gacha.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "email-ops/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "recursive-decision-ledger/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "django-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "repo-scan/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "context-budget/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gateguard/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "operator-approval-loop/references/approval_claims.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "gsap-scrolltriger/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "quarkus-security/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "remotion-video-creation/rules/transitions.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dox/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/scripts/tasteforge/contract.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "returns-reverse-logistics/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_assets.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "terminal-opener/scripts/open-terminal.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "impeccable/scripts/impeccable": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/run_loop.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-distillation/scripts/taste/plates.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "h3-quote-led.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "openclaw-persona-forge/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "plan-orchestrate/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "ck/commands/forget.mjs": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "taste-application/tests/test_interview.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "iterative-retrieval/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "skills/skill-creator/scripts/generate_report.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "lint-hunter/src/test_pollution.sh": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "pdf/scripts/fill_pdf_form_with_annotations.py": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "backend-patterns/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "master-agreement-generator/scripts/build-agreement.js": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "dynamic-workflow-mode/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  },
+  "scientific-db-uspto-database/SKILL.md": {
+    "hash": "unknown",
+    "last_modified": "unknown",
+    "stamped": true
+  }
+}

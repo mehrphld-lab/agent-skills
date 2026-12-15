@@ -1,0 +1,90 @@
+{
+  "_comment": "mind-map-v2 spec schema — canvas pt values = the 0191 reference page (3500x1465). See references/standard.md for the visual standard the renderer encodes.",
+
+  "meta": {
+    "canvas": [3500, 1465],
+    "scale": 2.0,
+    "seed": 42,
+    "_meta": {
+      "canvas": "page size in POINTS. Keep 3500x1465 for book mindmaps.",
+      "scale": "px per pt at render time (2.0 -> 7000x2930 px PNG)",
+      "seed": "deterministic watercolor/blob randomness; omit to hash the spec",
+      "font_path": "OPTIONAL absolute path override; default finds Parastoo variable",
+      "palette": "OPTIONAL list of hex colors for branches without explicit color",
+      "type": "OPTIONAL pt sizes: {label: 40, leaf: 21, badge_digit: 18, cloud: 27}"
+    }
+  },
+
+  "center": {
+    "at": [0.46, 0.51],
+    "image": "path/to/emblem.png",
+    "width": 0.28,
+    "decorations": [
+      {"at": [0.375, 0.88], "w": 0.10, "h": 0.05, "color": "#6fa8dc", "splats": 28, "alpha": 150, "blur": true},
+      {"at": [0.30, 0.86], "w": 0.06, "h": 0.03, "color": "#9fc4e8", "splats": 16}
+    ],
+    "_center": {
+      "at": "canvas center in FRACTIONS of width/height",
+      "image": "RGBA png; opaque images get their near-white bg knocked out automatically",
+      "width": "emblem width as fraction of canvas width (0.28-0.34); roots hide behind it",
+      "decorations": "watercolor blobs: at/w/h as fractions, color hex, splats count",
+      "side": "blob optional: 'left' biases splat placement leftward"
+    }
+  },
+
+  "branches": [
+    {
+      "label": "ブランچ راست title in Persian",
+      "angle": -62,
+      "tip": [0.73, 0.13],
+      "width_root": 26,
+      "width_tip": 9,
+      "curv": 0.55,
+      "label_at": 0.76,
+      "badge_at": 0.94,
+      "badge": 1,
+      "color": "#a463f3",
+      "root": [0.47, 0.5],
+      "children": [
+        {"label": "کلیدواژه L2", "side": "up",
+         "children": [{"label": "کلیدواژه L3"}]}
+      ],
+      "arms": [],
+      "fork": 0.48
+    },
+    "_branch_fields": {
+      "tip": "REQUIRED: trunk tip as fractions [x, y] of canvas — the fan crotch",
+      "angle": "optional initial tangent angle in deg (0-360 screen coords, y DOWN). Omit = auto radial",
+      "root": "optional explicit root in fractions; default = 46pt from center toward tip (hidden by emblem)",
+      "width_root/width_tip": "trunk ribbon width pt; default 26 -> 9 (thick hero branch may use 34)",
+      "curv": "0-1 how much the S-curve bulges (default 0.55)",
+      "label_at/badge_at": "position along path (0-1) for the rotated label / badge",
+      "badge": "digit in the green ring; defaults to branch order",
+      "color": "hex or name; omitted -> palette[i]",
+      "children": "L2 keywords: strings rendered above a straight terminal underline; 'side' up/down forced, else alternating; 'children' gives L3",
+      "arms": "EXPERIMENTAL fork pattern: [{tip, label, width_root, width_tip, curv, angle, children}] — splits one trunk into thick labeled arms from 'fork' point"
+    }
+  ],
+
+  "clouds": [
+    {
+      "text": "متن ابر نطر — a quote or emphasis",
+      "at": [0.10, 0.80],
+      "stub": [0.235, 0.60, 0.130, 0.760],
+      "color": "#04ea76"
+    },
+    "_cloud_fields": {
+      "at": "center as fractions; pill auto-sizes to the text",
+      "stub": "optional [x0,y0,x1,y1] fractions — short curved connector in branch color drawn from that point to the cloud",
+      "color": "stub color = source branch color"
+    }
+  ],
+
+  "links": [
+    {"from": [0.665, 0.075], "to": [0.315, 0.16], "color": "#a463f3", "width": 3.4, "dash": 15, "gap": 9, "sag": 0.16},
+    "_link_fields": {
+      "from/to": "fractions of canvas — put them ON leaf/branch zones, not empty space",
+      "color": "source branch color, dashed, no arrowhead, drawn at the very bottom"
+    }
+  ]
+}
